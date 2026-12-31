@@ -1,0 +1,155 @@
+:root {
+	--page-bg: hsl(227, 75%, 14%);
+	--card-bg: hsl(226, 25%, 17%);
+	--border-color: hsl(226, 11%, 37%);
+	--text-primary: white;
+	--text-secondary: hsl(0, 0%, 78%);
+}
+body.light-theme {
+	--page-bg: linear-gradient(180deg, #ebf2fc 0%, #eef8f9 100%);
+
+	--card-bg: hsl(200, 60%, 99%);
+	--border-color: hsl(217, 61%, 90%);
+	--text-primary: hsl(227, 75%, 14%);
+	--text-secondary: hsl(226, 11%, 37%);
+}
+@font-face {
+	font-family: "Noto Sans";
+	src: url("./assets/fonts/NotoSans-VariableFont_wdth,wght.ttf")
+		format("truetype");
+}
+body {
+	background-color: var(--page-bg);
+}
+.sun {
+	border: 1px solid hsl(226, 11%, 37%);
+	padding: 10px;
+	border-radius: 10px;
+	background-color: hsl(226, 11%, 37%);
+}
+.header {
+	background: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-radius: 15px;
+	padding: 12px 15px;
+	margin: 30px 70px;
+	display: flex;
+	justify-content: space-between;
+}
+.head {
+	display: flex;
+	justify-content: space-between;
+	margin: 30px 70px;
+}
+h1 {
+	color: var(--text-primary);
+	font-family: "Noto Sans", sans-serif;
+	font-weight: 500;
+}
+.headButton {
+	background-color: hsl(226, 11%, 37%);
+	border: 1px solid hsl(226, 11%, 37%);
+	border-radius: 12px;
+	padding: 5px 8px;
+	color: white;
+}
+.Buttons {
+	margin-top: 30px;
+}
+.switch-button {
+	width: 45px;
+	height: 24px;
+	border-radius: 20px;
+	border: none;
+	background-color: grey;
+	padding: 3px;
+}
+
+.switch-button span {
+	display: block;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background-color: white;
+  transition: transform 0.3s;
+}
+.switch-button.on {
+    background-color: #C7231A;
+}
+
+.switch-button.on span {
+    transform: translateX(21px);
+}
+.main-card {
+	margin: 0 70px;
+}
+
+.extension-card {
+	background-color: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-radius: 12px;
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	min-height: 160px;
+	gap: 20px;
+}
+
+.extension-info {
+	display: flex;
+	align-items: flex-start;
+	gap: 15px;
+}
+
+.extension-info img {
+	width: 50px;
+	height: 50px;
+}
+
+.extension-details h2 {
+	color: white;
+	margin: 0 0 8px;
+}
+
+.extension-details p {
+	color: hsl(0, 0%, 75%);
+	margin: 0;
+	font-size: 14px;
+}
+
+.extension-actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.main-card {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 15px;
+	max-width: 1100px;
+	margin: 30px auto;
+}
+.remove-button {
+	border: 1px solid hsl(226, 11%, 37%);
+	border-radius: 12px;
+	padding: 5px 8px;
+	color: white;
+	background-color: hsl(225, 23%, 24%);
+}
+h2 {
+	color: var(--text-primary);
+	font-family: "Noto Sans", sans-serif;
+	font-weight: 400;
+}
+p {
+	color: var(--text-secondary);
+	font-family: "Noto Sans", sans-serif;
+}
+.remove-button:hover {
+	background-color: hsl(3, 86%, 64%);
+}
+.headButton.selected {
+    background-color: #C7231A;
+    color: white;
+}
